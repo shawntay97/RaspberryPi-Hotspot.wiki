@@ -1,5 +1,5 @@
 # How to configure Raspberry Pi 3 Hotspot
-
+## Download network manager
 command line:
 
 `sudo apt update`
@@ -10,12 +10,13 @@ command line:
 
 `sudo ln -sf /lib/systemd/resolv.conf /etc/resolv.conf`
 
-# Configure VNC
+## Configure VNC
 
 `sudo apt-get install tightvncserver`
 
 `vnvserver :1`
 
 Configure autostart for vnc server
+
 `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
 
