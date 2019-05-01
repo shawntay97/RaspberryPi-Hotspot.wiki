@@ -1,6 +1,6 @@
 # How to configure Raspberry Pi 3 Hotspot
 ## Download network manager
-command line:
+Command line:
 
 `sudo apt update`
 
